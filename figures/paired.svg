@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470">
+<title>Peak door angle by paired scene and seed</title>
+<rect width="100%" height="100%" rx="15" fill="#f6f8fb"/>
+<g font-family="Arial, sans-serif" fill="#183750">
+<text x="32" y="36" fill="#183750" font-size="22" text-anchor="start">Peak door angle (degrees)</text>
+<text x="455" y="35" fill="#4564aa" font-size="16" text-anchor="start">●  Head only</text>
+<text x="611" y="35" fill="#00826b" font-size="16" text-anchor="start">●  Three views</text>
+<text x="820" y="35" fill="#ba4a24" font-size="16" text-anchor="start">54° threshold</text>
+<text x="75" y="78" fill="#183750" font-size="19" text-anchor="start">Standard</text>
+<path d="M75.00 100.00 L75.00 422.00" stroke="#dce4eb" stroke-width="1"/>
+<text x="75.0" y="445" fill="#183750" font-size="13" text-anchor="middle">0</text>
+<path d="M174.00 100.00 L174.00 422.00" stroke="#dce4eb" stroke-width="1"/>
+<text x="174.0" y="445" fill="#183750" font-size="13" text-anchor="middle">15</text>
+<path d="M273.00 100.00 L273.00 422.00" stroke="#dce4eb" stroke-width="1"/>
+<text x="273.0" y="445" fill="#183750" font-size="13" text-anchor="middle">30</text>
+<path d="M372.00 100.00 L372.00 422.00" stroke="#dce4eb" stroke-width="1"/>
+<text x="372.0" y="445" fill="#183750" font-size="13" text-anchor="middle">45</text>
+<path d="M431.40 100.00 L431.40 422.00" stroke="#ba4a24" stroke-width="1"/>
+<text x="431.4" y="445" fill="#183750" font-size="13" text-anchor="middle">54</text>
+<path d="M471.00 100.00 L471.00 422.00" stroke="#dce4eb" stroke-width="1"/>
+<text x="471.0" y="445" fill="#183750" font-size="13" text-anchor="middle">60</text>
+<text x="61" y="122" fill="#183750" font-size="15" text-anchor="end">205</text>
+<path d="M137.60 117.00 L258.05 117.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="137.60" cy="117" r="5.3" fill="#4564aa"/>
+<circle cx="258.05" cy="117" r="5.3" fill="#00826b"/>
+<text x="61" y="154" fill="#183750" font-size="15" text-anchor="end">213</text>
+<path d="M118.82 149.00 L169.42 149.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="118.82" cy="149" r="5.3" fill="#4564aa"/>
+<circle cx="169.42" cy="149" r="5.3" fill="#00826b"/>
+<text x="61" y="186" fill="#183750" font-size="15" text-anchor="end">227</text>
+<path d="M166.72 181.00 L247.01 181.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="166.72" cy="181" r="5.3" fill="#4564aa"/>
+<circle cx="247.01" cy="181" r="5.3" fill="#00826b"/>
+<text x="61" y="218" fill="#183750" font-size="15" text-anchor="end">230</text>
+<path d="M231.50 213.00 L305.29 213.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="231.50" cy="213" r="5.3" fill="#4564aa"/>
+<circle cx="305.29" cy="213" r="5.3" fill="#00826b"/>
+<text x="61" y="250" fill="#183750" font-size="15" text-anchor="end">245</text>
+<path d="M122.56 245.00 L181.90 245.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="122.56" cy="245" r="5.3" fill="#4564aa"/>
+<circle cx="181.90" cy="245" r="5.3" fill="#00826b"/>
+<text x="61" y="282" fill="#183750" font-size="15" text-anchor="end">248</text>
+<path d="M94.31 277.00 L124.64 277.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="94.31" cy="277" r="5.3" fill="#4564aa"/>
+<circle cx="124.64" cy="277" r="5.3" fill="#00826b"/>
+<text x="61" y="314" fill="#183750" font-size="15" text-anchor="end">253</text>
+<path d="M94.14 309.00 L266.52 309.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="94.14" cy="309" r="5.3" fill="#4564aa"/>
+<circle cx="266.52" cy="309" r="5.3" fill="#00826b"/>
+<text x="61" y="346" fill="#183750" font-size="15" text-anchor="end">256</text>
+<path d="M198.08 341.00 L82.80 341.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="198.08" cy="341" r="5.3" fill="#4564aa"/>
+<circle cx="82.80" cy="341" r="5.3" fill="#00826b"/>
+<text x="61" y="378" fill="#183750" font-size="15" text-anchor="end">288</text>
+<path d="M104.87 373.00 L254.44 373.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="104.87" cy="373" r="5.3" fill="#4564aa"/>
+<circle cx="254.44" cy="373" r="5.3" fill="#00826b"/>
+<text x="61" y="410" fill="#183750" font-size="15" text-anchor="end">299</text>
+<path d="M159.74 405.00 L225.75 405.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="159.74" cy="405" r="5.3" fill="#4564aa"/>
+<circle cx="225.75" cy="405" r="5.3" fill="#00826b"/>
+<text x="560" y="78" fill="#183750" font-size="19" text-anchor="start">Randomized</text>
+<path d="M560.00 100.00 L560.00 422.00" stroke="#dce4eb" stroke-width="1"/>
+<text x="560.0" y="445" fill="#183750" font-size="13" text-anchor="middle">0</text>
+<path d="M659.00 100.00 L659.00 422.00" stroke="#dce4eb" stroke-width="1"/>
+<text x="659.0" y="445" fill="#183750" font-size="13" text-anchor="middle">15</text>
+<path d="M758.00 100.00 L758.00 422.00" stroke="#dce4eb" stroke-width="1"/>
+<text x="758.0" y="445" fill="#183750" font-size="13" text-anchor="middle">30</text>
+<path d="M857.00 100.00 L857.00 422.00" stroke="#dce4eb" stroke-width="1"/>
+<text x="857.0" y="445" fill="#183750" font-size="13" text-anchor="middle">45</text>
+<path d="M916.40 100.00 L916.40 422.00" stroke="#ba4a24" stroke-width="1"/>
+<text x="916.4" y="445" fill="#183750" font-size="13" text-anchor="middle">54</text>
+<path d="M956.00 100.00 L956.00 422.00" stroke="#dce4eb" stroke-width="1"/>
+<text x="956.0" y="445" fill="#183750" font-size="13" text-anchor="middle">60</text>
+<text x="546" y="122" fill="#183750" font-size="15" text-anchor="end">205</text>
+<path d="M597.16 117.00 L606.23 117.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="597.16" cy="117" r="5.3" fill="#4564aa"/>
+<circle cx="606.23" cy="117" r="5.3" fill="#00826b"/>
+<text x="546" y="154" fill="#183750" font-size="15" text-anchor="end">213</text>
+<path d="M672.07 149.00 L700.61 149.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="672.07" cy="149" r="5.3" fill="#4564aa"/>
+<circle cx="700.61" cy="149" r="5.3" fill="#00826b"/>
+<text x="546" y="186" fill="#183750" font-size="15" text-anchor="end">227</text>
+<path d="M728.46 181.00 L729.89 181.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="728.46" cy="181" r="5.3" fill="#4564aa"/>
+<circle cx="729.89" cy="181" r="5.3" fill="#00826b"/>
+<text x="546" y="218" fill="#183750" font-size="15" text-anchor="end">230</text>
+<path d="M694.30 213.00 L750.07 213.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="694.30" cy="213" r="5.3" fill="#4564aa"/>
+<circle cx="750.07" cy="213" r="5.3" fill="#00826b"/>
+<text x="546" y="250" fill="#183750" font-size="15" text-anchor="end">245</text>
+<path d="M568.61 245.00 L629.31 245.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="568.61" cy="245" r="5.3" fill="#4564aa"/>
+<circle cx="629.31" cy="245" r="5.3" fill="#00826b"/>
+<text x="546" y="282" fill="#183750" font-size="15" text-anchor="end">248</text>
+<path d="M811.62 277.00 L639.46 277.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="811.62" cy="277" r="5.3" fill="#4564aa"/>
+<circle cx="639.46" cy="277" r="5.3" fill="#00826b"/>
+<text x="546" y="314" fill="#183750" font-size="15" text-anchor="end">253</text>
+<path d="M712.10 309.00 L769.90 309.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="712.10" cy="309" r="5.3" fill="#4564aa"/>
+<circle cx="769.90" cy="309" r="5.3" fill="#00826b"/>
+<text x="546" y="346" fill="#183750" font-size="15" text-anchor="end">256</text>
+<path d="M562.42 341.00 L631.32 341.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="562.42" cy="341" r="5.3" fill="#4564aa"/>
+<circle cx="631.32" cy="341" r="5.3" fill="#00826b"/>
+<text x="546" y="378" fill="#183750" font-size="15" text-anchor="end">288</text>
+<path d="M666.15 373.00 L917.34 373.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="666.15" cy="373" r="5.3" fill="#4564aa"/>
+<circle cx="917.34" cy="373" r="5.3" fill="#00826b"/>
+<text x="546" y="410" fill="#183750" font-size="15" text-anchor="end">299</text>
+<path d="M695.10 405.00 L727.25 405.00" stroke="#a9b9c5" stroke-width="3"/>
+<circle cx="695.10" cy="405" r="5.3" fill="#4564aa"/>
+<circle cx="727.25" cy="405" r="5.3" fill="#00826b"/>
+</g></svg>

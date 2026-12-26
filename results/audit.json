@@ -1,0 +1,33 @@
+{
+  "verified": 100,
+  "groups": {
+    "clean": {
+      "count": 50,
+      "models": {
+        "0": 27,
+        "1": 23
+      },
+      "angle_min": 59.19741346104059,
+      "angle_mean": 59.92813660486578,
+      "frames": 15542,
+      "with_clutter": 0
+    },
+    "randomized": {
+      "count": 50,
+      "models": {
+        "1": 32,
+        "0": 18
+      },
+      "angle_min": 59.18571334699236,
+      "angle_mean": 59.811268379864714,
+      "frames": 15468,
+      "with_clutter": 50
+    }
+  },
+  "pull_steps": 100000,
+  "drops": 0,
+  "rejected": {
+    "contact": 12,
+    "no_grip": 4
+  }
+}

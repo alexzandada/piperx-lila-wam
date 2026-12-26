@@ -1,0 +1,17 @@
+group,seed,reason
+clean,10,contact
+clean,13,no_grip
+clean,21,contact
+clean,30,contact
+clean,35,no_grip
+clean,36,no_grip
+clean,54,contact
+randomized,19,contact
+randomized,26,contact
+randomized,27,no_grip
+randomized,29,contact
+randomized,32,contact
+randomized,35,contact
+randomized,36,contact
+randomized,44,contact
+randomized,50,contact
